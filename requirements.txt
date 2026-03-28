@@ -1,0 +1,16 @@
+#Data science and ML
+pandas 
+numpy
+scikit-learn
+seaborn
+matplotlib
+imbalanced-learn
+joblib
+
+#Backend
+fastapi
+uvicorn
+pydantic
+
+#Development
+notebook
